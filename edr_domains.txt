@@ -1,0 +1,47 @@
+# EDReject NRPT 域名黑名单（国内常见杀毒/EDR/终端安全）
+# 格式: 每行一个根域或后缀（不要写 *.）；# 开头为注释
+# 程序会对每条同时添加 apex 与 .apex 两条 NRPT 规则
+#
+# 注意:
+# - 仅影响 Windows DNS Client；DoH / 硬编码 IP 不受影响
+# - 勿加入过于宽泛的根域（如 qq.com / microsoft.com），以免误伤业务
+# - 域名会变更，请按实测补充
+
+# —— 火绒 ——
+huorong.cn
+
+# —— 360 ——
+360.cn
+360safe.com
+qihoo.com
+qhimg.com
+360totalsecurity.com
+
+# —— 腾讯电脑管家（收窄，避免整站 qq.com）——
+guanjia.qq.com
+
+# —— 金山毒霸 / 猎豹 ——
+ijinshan.com
+duba.net
+duba.com
+kingsoft.com
+
+# —— 奇安信 ——
+qianxin.com
+qax.com
+
+# —— 深信服 ——
+sangfor.com.cn
+sangfor.com
+
+# —— 安恒 ——
+dbappsecurity.com.cn
+
+# —— 亚信安全 ——
+asiainfo-sec.com
+
+# —— 瑞星 ——
+rising.com.cn
+
+# —— 微步（威胁情报，部分终端会联）——
+threatbook.cn
